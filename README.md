@@ -14,8 +14,8 @@
 ## Identité
 **Nom :** Hassani\
 **Prénom :** Sonia\
-:10 Janvier
-:0670000000
+:10 Janvier\
+:0670000000\
 :hassnisonia.etude@gmail.com 
 ## Formations et Diplômes
 2026: BTS SIO
